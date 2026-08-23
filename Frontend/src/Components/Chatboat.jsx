@@ -66,7 +66,7 @@ function Chatboat() {
     <div className="bg-white shadow-2xl rounded-2xl w-full max-w-3xl overflow-hidden">
 
       <div className="bg-blue-900 text-white text-center py-5 text-2xl font-bold">
-        Research Agent
+        Research Assistant
       </div>
 
       <div className="h-[500px] w-full overflow-y-auto p-6 bg-gray-50">
