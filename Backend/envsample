@@ -1,0 +1,7 @@
+groq_api_key=
+tavily_api_key=
+
+APP_NAME=AI Research Assistant
+DEBUG=False
+MODEL_NAME=
+CORS_ORIGINS=
