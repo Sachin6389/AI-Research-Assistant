@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pydantic-settings
+
+langchain
+langgraph
+langchain-groq
+langchain-community
+tavily-python
+
+httpx
