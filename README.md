@@ -1,4 +1,4 @@
-# 🔬 AI Research Agent – Autonomous Web Research & Report Generation
+# 🔬 AI Research Assistant – Autonomous Web Research & Report Generation
 
 An AI-powered research application that combines a **React.js frontend** with a **FastAPI + LangGraph backend** to research user questions, call external tools, process retrieved information, and generate structured research responses.
 
